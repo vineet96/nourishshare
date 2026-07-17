@@ -13,7 +13,7 @@ app.use(cors());
 app.use(express.json());
 
 // Google OAuth client ID (from env or fallback)
-const GOOGLE_CLIENT_ID = process.env.GOOGLE_CLIENT_ID || '1035987332219-v4q8unldb18q63nqq9vhrshn9097897g.apps.googleusercontent.com';
+const GOOGLE_CLIENT_ID = process.env.GOOGLE_CLIENT_ID || '446449044316-be3bdnavaeeubdjtd4230cl8npqdot7c.apps.googleusercontent.com';
 const client = new OAuth2Client(GOOGLE_CLIENT_ID);
 
 // Authentication Middleware
